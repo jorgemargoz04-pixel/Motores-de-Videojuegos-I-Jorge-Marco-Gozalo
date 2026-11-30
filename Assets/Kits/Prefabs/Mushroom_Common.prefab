@@ -60,6 +60,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -55.757
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 62ddf873d590be5408f0c41e080b62e4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 31650b872f9179d45b2efabfd3f210ac, type: 2}
     - target: {fileID: 919132149155446097, guid: 62ddf873d590be5408f0c41e080b62e4, type: 3}
       propertyPath: m_Name
       value: Mushroom_Common
